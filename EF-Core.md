@@ -23,5 +23,10 @@
 ![image](https://user-images.githubusercontent.com/12446917/164369071-29106f97-89e5-4f89-87c5-71a92db8e1ea.png)
 ### 7) Customize TableName in Database SQL
 ![image](https://user-images.githubusercontent.com/12446917/164369302-dd04ae96-7af3-4e75-9e51-fa1070173db1.png)
- 
+### 8) Apply DI for ClothingStoreContext 
+![image](https://user-images.githubusercontent.com/12446917/164453149-04df9201-2748-4514-b2df-8c06248d9b75.png)    
+![image](https://user-images.githubusercontent.com/12446917/164453335-ecb69a2c-ff83-4e82-918c-19bdfb7af0f4.png)     
+### 9) AddDatabaseDeveloperPageException Service    
+![image](https://user-images.githubusercontent.com/12446917/164454310-20b73454-1057-409a-84f5-07bf929a9d34.png)    
+![image](https://user-images.githubusercontent.com/12446917/164454417-96cfccf6-2a97-45ff-bd36-21610c328b3e.png)
 
