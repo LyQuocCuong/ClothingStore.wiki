@@ -1,4 +1,3 @@
-## Apply EFCore to project
 ### 1) Install 2 packages:
 `- Microsoft.EntityFrameworkCore.SqlServer`   
 `- Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore`
@@ -18,5 +17,11 @@
 ![image](https://user-images.githubusercontent.com/12446917/164201745-2ed29bd8-d73f-495e-8065-b74539f48d5f.png)   
 ![image](https://user-images.githubusercontent.com/12446917/164203397-70a33027-84df-4943-8379-bb6593d48293.png)   
 ![image](https://user-images.githubusercontent.com/12446917/164203240-c437e158-584c-4b6a-9248-0b75cceb02ea.png)   
+### 6) DatabaseContext
+![image](https://user-images.githubusercontent.com/12446917/164368103-bb977526-71b9-4f79-9f09-33264ab51dfd.png)
+![image](https://user-images.githubusercontent.com/12446917/164368379-03a59c35-ada2-40c9-86b0-583153bcd7be.png)
+![image](https://user-images.githubusercontent.com/12446917/164369071-29106f97-89e5-4f89-87c5-71a92db8e1ea.png)
+### 7) Customize TableName in Database SQL
+![image](https://user-images.githubusercontent.com/12446917/164369302-dd04ae96-7af3-4e75-9e51-fa1070173db1.png)
  
 
