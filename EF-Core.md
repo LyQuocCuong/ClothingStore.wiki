@@ -1,5 +1,14 @@
 
 ***
+### 20) 
+
+***
+### 19) Relationship Terms
+1. Principal Table
+2. Dependent Table
+3. Required Relation
+4. Optional Relation
+***
 ### 18) THREE ways to include an EntityTable      
 ![image](https://user-images.githubusercontent.com/12446917/165502580-d9247a0e-b2d7-4cad-ae78-81e34025d4c4.png)       
 ![image](https://user-images.githubusercontent.com/12446917/165502696-765fee4f-9771-4ce5-a4b9-0d94970dbc25.png)       
