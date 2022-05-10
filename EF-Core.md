@@ -1,13 +1,34 @@
 
 ***
-### 20) 
+### 20) Navigation Properties
+
+### 21) One-to-Many (Configuration)
 
 ***
+### 20) One-to-Many (Convention)
+![image](https://user-images.githubusercontent.com/12446917/167605449-5ef495eb-5f9a-4746-94d9-68df0f68c341.png)
+***
+### 22) One-to-One (Mechanism)
+![image](https://user-images.githubusercontent.com/12446917/167610083-9e4ed2bf-0d6c-49d7-a10a-24f658ec5927.png)   
+***
+### 21) One-to-One (Fluent Api)
+![image](https://user-images.githubusercontent.com/12446917/167611588-cb9217e3-7246-4f98-b98f-1527ec4d52bb.png)
+![image](https://user-images.githubusercontent.com/12446917/167612286-72c3b405-9522-4cdd-a966-754a2a22b5a0.png)
+***
+### 20) One-to-One (Convention)    
+![image](https://user-images.githubusercontent.com/12446917/167607537-138673e6-0416-4c19-8b2c-489d933315b4.png)    
+***
 ### 19) Relationship Terms
-1. Principal Table
-2. Dependent Table
-3. Required Relation
-4. Optional Relation
+0. Navigation Properties      
+> ![image](https://user-images.githubusercontent.com/12446917/167588135-4bf71df1-e35b-4fbe-be2b-9fc528fed205.png)     
+1. Reference Navigation Properties      
+> A `reference` navigation property having a multiplicity of `zero or one `.   
+2. Collection Navigation Properties    
+> A `collection` navigation property having a multiplicity of `many `.
+3. Principal Entity
+> The `principal` entity in a one-to-many relationship is the one that `has the collection navigation property `
+4. Dependent Entity
+> The `dependent` entity is the one with the `reference navigation property `.
 ***
 ### 18) THREE ways to include an EntityTable      
 ![image](https://user-images.githubusercontent.com/12446917/165502580-d9247a0e-b2d7-4cad-ae78-81e34025d4c4.png)       
